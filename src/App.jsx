@@ -31,7 +31,7 @@ export default function App() {
             Calculadora de Propinas
           </h1>
           <p className="text-sm text-slate-500 mt-1">
-            Calcula la propina y el total en segundos 🍽️
+            Calcula la propina y el total
           </p>
         </header>
 
